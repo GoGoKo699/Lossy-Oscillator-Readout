@@ -1,0 +1,23 @@
+# Lossy oscillator readout
+
+Estimate one known source observable from copies already attenuated by a fixed known vacuum channel. A fixed list of binary settings can use classical feedback. The source support is 0 through N. All outcomes count. Bounds concern copy complexity at fixed confidence with ideal post-loss control.
+
+## Scientific routes
+
+- [Overview](README.md) gives the half-transmission comparison.
+- [Science guide](science/README.md) connects the proofs.
+- [Model](science/model.md) defines access, notation and limiting order.
+- [Inversion](science/inversion.md) gives the inverse coefficients and diagonal parity benchmark.
+- [Collective bound](science/collective.md) proves the weighted row estimate and coherence lower bound.
+- [Settings](science/settings.md) specifies the measurements and scores.
+- [Converse](science/converse.md) gives the adaptive small-list lower bounds.
+- [Comparisons](references/RELATED_WORK.md) and [bibliography](references/references.bib) identify inherited ingredients.
+
+## Learning and reproduction
+
+- [Worked example](learning/TUTORIAL.md) starts with two photons.
+- [Bridge](learning/BRIDGE.md) translates Watrous's measurement and discrimination results.
+- [Thirty milestones](learning/MILESTONES.md) connect background to the main argument.
+- [Verification](verification/README.md) lists dependencies, commands, negative controls and expected results.
+
+Three settings are minimal at 50% transmission. Four are minimal at 10% and sufficient at every fixed strictly positive transmission below one. The diagonal benchmark and the unrestricted coherent benchmark differ. The setting threshold for all remaining cases, finite optimum constants and realistic control costs are separate questions.
