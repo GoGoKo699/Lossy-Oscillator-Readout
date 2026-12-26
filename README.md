@@ -37,10 +37,11 @@ With Python 3, NumPy and SciPy, run
 ```bash
 python3 -B verification/check.py
 python3 -B verification/three.py
+python3 -B verification/four.py
 ```
 
 The [verification guide](verification/README.md) explains the finite channel tests, negative controls and large-cutoff calculations.
 
 ## Purpose and contact
 
-This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699$`gmail.com](mailto:gogoko699`$gmail.com).
+This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
