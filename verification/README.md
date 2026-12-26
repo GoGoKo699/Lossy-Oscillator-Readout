@@ -15,7 +15,7 @@ python3 -B verification/check.py --section finite
 python3 -B verification/check.py --section saddle
 ```
 
-Both scripts exit with an error if a comparison fails. The [baseline checks](check.py) print two PASS lines and fifteen numerical rows. The [three-setting checks](three.py) print the exponential bases and two more PASS lines. Each script uses a fixed seed for its complex Hermitian test matrices, 4729 and 9017 respectively.
+All three scripts exit with an error if a comparison fails. The [baseline checks](check.py) print two PASS lines and fifteen numerical rows. The [three-setting checks](three.py) print the exponential bases and two more PASS lines. The [four-setting checks](four.py) print four comparisons and one PASS line. The fixed seeds for the complex Hermitian test matrices are 4729, 9017 and 1138, respectively.
 
 ## Small matrices
 
