@@ -21,3 +21,8 @@ Estimate one known source observable from copies already attenuated by a fixed k
 - [Verification](verification/README.md) lists dependencies, commands, negative controls and expected results.
 
 Three settings are minimal at 50% transmission. Four are minimal at 10% and sufficient at every fixed strictly positive transmission below one. The diagonal benchmark and the unrestricted coherent benchmark differ. The setting threshold for all remaining cases, finite optimum constants and realistic control costs are separate questions.
+
+## How clean must the detector bit be?
+
+- [Model and proof](science/extension.md) — Known independent flips of probability p ≤ 1/4 add order p·9ᴺ to the half-loss copy bound even with unrestricted adaptive choices of binary effects.
+- [Finite check](verification/check_extension.py)

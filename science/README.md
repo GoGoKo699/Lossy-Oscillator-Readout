@@ -17,3 +17,7 @@ On diagonal targets the count contains all relevant information for number mixtu
 For two binary settings the cost rises to base 6. **Parity alone** forces this extra cost. A target that is easier with a full detector can therefore expose the limitation of a restricted one.
 
 The rates assume ideal control, a hard cutoff and fixed known loss. The four-setting upper bound and the one- and two-setting obstructions hold across the entire open interval of transmissions. A general criterion for when three settings suffice remains open. See the [verification guide](../verification/README.md) and [literature comparison](../references/RELATED_WORK.md).
+
+## [How clean must the detector bit be?](extension.md)
+
+Known independent flips of probability p ≤ 1/4 add order p·9ᴺ to the half-loss copy bound even with unrestricted adaptive choices of binary effects.

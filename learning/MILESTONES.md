@@ -127,3 +127,9 @@ Using M13, M19 and M27, predict what changes if the inverse signs are dropped or
 ### M30 · How many settings are enough?
 
 Bring M21 and M25–M29 together. Use matching bounds to explain the minimum of three at half transmission and four at one tenth. Explain why the stated tests leave some efficiencies unclassified and why equal asymptotic order leaves finite budgets and hardware costs open. Return to the [theorem](../science/model.md).
+
+## Apply the final milestone
+
+Invert half thinning on a point mass at level two minus vacuum. Separate the positive and negative inputs and find an effect attaining their output variation distance.
+
+[Compare with the derivation](../science/extension.md) · [Reproduce a finite case](../verification/check_extension.py)

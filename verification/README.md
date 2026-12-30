@@ -55,3 +55,7 @@ The final column is the squared inverse weight sum times the probability of rece
 | 0.80 | 8192 | 7037 | 1.146005 |
 
 The rows test the predicted scale of a particular witness. They do not compute the optimal risk. The linear program concerns a biased single-copy statistic. The converse for arbitrary estimators with adaptive settings and the asymptotic bounds require the analytical arguments in the [scientific account](../README.md).
+
+## [How clean must the detector bit be?](../science/extension.md)
+
+Run `python3 verification/check_extension.py` from the repository root with Python 3.11 and the standard library. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.
