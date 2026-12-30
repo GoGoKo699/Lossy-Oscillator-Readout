@@ -4,6 +4,10 @@
 
 A source sends identical copies of an unknown oscillator state with at most N photons. Each passes through known vacuum loss. You choose one bounded observable in advance and want its mean **before** the loss. On each received copy, a binary detector returns a click or no click. You keep the setting label and the bit.
 
+## How clean must the detector bit be?
+
+At half transmission a known symmetric bit error p adds a cost of order p·9ᴺ to the ideal copy bound. Three settings attain the resulting order. Even selecting a new binary effect after each answer cannot evade this term. [Derivation and limits](science/extension.md) · [Finite check](verification/check_extension.py)
+
 ## What changes when a setting is added?
 
 At 50% transmission and fixed small additive error, the worst-case copy counts have these orders as the cutoff grows. Write $`D=7/2+\sqrt{6}\approx5.94949`$.
