@@ -46,6 +46,12 @@ python3 -B verification/four.py
 
 The [verification guide](verification/README.md) explains the finite channel tests, negative controls and large-cutoff calculations.
 
+## One noisy bit after several received copies
+
+At half transmission, collecting up to L copies before each noisy binary report divides the detector penalty by L until the ideal collective limit is reached.
+
+[Derivation and scope](science/grouped-reports.md) · [Worked example](learning/TUTORIAL.md#grouped-reports) · [Finite check](verification/check_grouped_reports.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

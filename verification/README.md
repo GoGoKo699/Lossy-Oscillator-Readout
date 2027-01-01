@@ -59,3 +59,9 @@ The rows test the predicted scale of a particular witness. They do not compute t
 ## [How clean must the detector bit be?](../science/extension.md)
 
 Run `python3 verification/check_extension.py` from the repository root with Python 3.11 and the standard library. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.
+
+## One noisy bit after several received copies
+
+[Proof](../science/grouped-reports.md)
+
+Run `python3 verification/check_grouped_reports.py` from the repository root using Python 3.10 or later. The test enumerates signed input polynomials, applies thinning directly and checks the uniform derivative of the block OR inverse below its saturation cap. The final line is `OK`. The finite test illustrates the argument. The general guarantee follows from the proof.

@@ -82,3 +82,13 @@ Try classifying three matrix entries at cutoff 20. First isolate any entry touch
 The [numerical checks](../verification/README.md) include a useful experiment. Predict what happens if a nonclick on the centered setting receives zero. The cancellation between positive and negative scores fails, even for vacuum.
 
 The [theorem](../science/model.md) compares worst-case copy counts as the cutoff grows. Three settings match the collective order at half transmission. At one-tenth transmission four are necessary. In either case the setting count stays small while the number of required copies grows exponentially.
+
+<a name="grouped-reports"></a>
+
+## One noisy bit after several received copies
+
+If a single effect clicks with probability at most 10⁻⁴, which block size lets a detector send the OR of all clean clicks without severe saturation? Compare 1,000 and 100,000.
+
+**Solution.** At 1,000 the derivative with respect to click probability is at least 900. At 100,000 near the top of the range it drops to about 4.54. The protocol caps block size before saturation and inverts the OR probability rather than dividing its value by the number of copies.
+
+[Full argument](../science/grouped-reports.md) · [Check the calculation](../verification/check_grouped_reports.py)

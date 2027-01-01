@@ -21,3 +21,7 @@ The rates assume ideal control, a hard cutoff and fixed known loss. The four-set
 ## [How clean must the detector bit be?](extension.md)
 
 Known independent flips of probability p ≤ 1/4 add order p·9ᴺ to the half-loss copy bound even with unrestricted adaptive choices of binary effects.
+
+## [One noisy bit after several received copies](grouped-reports.md)
+
+At half transmission, collecting up to L copies before each noisy binary report divides the detector penalty by L until the ideal collective limit is reached.
