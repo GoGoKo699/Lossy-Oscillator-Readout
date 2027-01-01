@@ -26,3 +26,7 @@ Three settings are minimal at 50% transmission. Four are minimal at 10% and suff
 
 - [Model and proof](science/extension.md) — Known independent flips of probability p ≤ 1/4 add order p·9ᴺ to the half-loss copy bound even with unrestricted adaptive choices of binary effects.
 - [Finite check](verification/check_extension.py)
+
+One noisy bit after several received copies
+At half transmission, collecting up to L copies before each noisy binary report divides the detector penalty by L until the ideal collective limit is reached.
+Read science/grouped-reports.md for the proof, learning/TUTORIAL.md for the exercise and verification/README.md for the check.
